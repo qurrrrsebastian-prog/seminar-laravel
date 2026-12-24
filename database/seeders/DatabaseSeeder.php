@@ -18,7 +18,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         Mahasiswa::create([
-            'nim' => '2512501160',
+            'nim' => '2400000001',
             'nama' => 'Avatar Putra',
             'email' => 'avatar@budiluhur.ac.id',
             'password' => 'password123', // di-hash otomatis (cast hashed)

@@ -27,7 +27,7 @@ php artisan serve
 Buka http://127.0.0.1:8000
 
 ## 🔑 Akun Demo
-- **Mahasiswa:** NIM `2512501160` / `password123`
+- **Mahasiswa:** NIM `2400000001` / `password123`
 - **Admin:** `admin` / `admin123` (di `/admin/login`)
 
 ## 🔄 Alur sesuai UML
